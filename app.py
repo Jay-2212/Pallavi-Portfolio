@@ -2,8 +2,8 @@
 Pallavi R. Kamath - Professional Portfolio Website
 ===================================================
 
-A personal portfolio showcasing Pallavi's journey from hands-on volunteering 
-to healthcare leadership - highlighting her empathy, initiative, and natural 
+A personal portfolio showcasing Pallavi's journey from hands-on volunteering
+to healthcare leadership - highlighting her empathy, initiative, and natural
 leadership that drives her to deliver care at scale.
 
 Pallavi's Journey:
@@ -42,17 +42,17 @@ portfolio_data = {
     "email": "pallavirkamath06@gmail.com",
     "phone": "+91 8277113400",
     "linkedin": "https://www.linkedin.com/in/pallavirkamath",
-    
+
     # HERO SECTION - Who Pallavi Is
     "hero": {
         "greeting": "Hello, I'm Pallavi",
         "tagline": "I believe healthcare is about human connection",
-        "story": """An occupational therapist at heart, I discovered my purpose through 300+ hours of volunteering 
-        with children and communities in need. From teaching in village schools to organizing national volunteer 
-        movements, I learned that true care lives in empathy, not just protocols. This journey led me to 
-        healthcare operations - because I believe the best way to help more people is to build systems that 
-        deliver care with dignity, compassion, and excellence. Whether it's a child's first step in therapy, 
-        a volunteer discovering their potential, or an elderly patient finding comfort in their final days - 
+        "story": """An occupational therapist at heart, I discovered my purpose through 300+ hours of volunteering
+        with children and communities in need. From teaching in village schools to organizing national volunteer
+        movements, I learned that true care lives in empathy, not just protocols. This journey led me to
+        healthcare operations - because I believe the best way to help more people is to build systems that
+        deliver care with dignity, compassion, and excellence. Whether it's a child's first step in therapy,
+        a volunteer discovering their potential, or an elderly patient finding comfort in their final days -
         every person deserves to be seen, heard, and cared for.""",
         "main_image": "images/pallavi-main.jpg",
         "stats": [
@@ -61,7 +61,7 @@ portfolio_data = {
             {"value": "6", "label": "Years of Service"}
         ]
     },
-    
+
     # MY JOURNEY - The Story Arc
     "my_journey": {
         "title": "My Journey of Purpose",
@@ -73,11 +73,11 @@ portfolio_data = {
                 "years": "2019 - 2023",
                 "title": "Finding Myself Through Service",
                 "organization": "Volunteer Service Organization (VSO)",
-                "story": """I joined VSO as a volunteer in 2019, not knowing it would transform my life. Starting with 
-                community outreach and educational programs, I discovered my love for helping others. Over 300 hours 
-                of service taught me that leadership isn't about titles - it's about showing up, caring deeply, and 
-                inspiring others to do the same. From teaching children in village schools to coordinating logistics 
-                for 15+ projects, I grew from volunteer to Student Ambassador - leading India's largest student-run 
+                "story": """I joined VSO as a volunteer in 2019, not knowing it would transform my life. Starting with
+                community outreach and educational programs, I discovered my love for helping others. Over 300 hours
+                of service taught me that leadership isn't about titles - it's about showing up, caring deeply, and
+                inspiring others to do the same. From teaching children in village schools to coordinating logistics
+                for 15+ projects, I grew from volunteer to Student Ambassador - leading India's largest student-run
                 volunteer organization and mobilizing 2500+ volunteers nationally.""",
                 "key_moments": [
                     "Started as volunteer, accumulated 300+ service hours",
@@ -101,10 +101,10 @@ portfolio_data = {
                 "years": "2024 - 2026",
                 "title": "Learning to Deliver Care at Scale",
                 "organization": "Master of Hospital Administration, MAHE Manipal",
-                "story": """My experiences in VSO showed me the gap between good intentions and systematic impact. 
-                I realized that to help more people, I needed to understand healthcare operations - how to build 
-                systems, manage resources, and create sustainable frameworks for care delivery. Pursuing my MHA 
-                was about amplifying my ability to serve. It's where I learned that operational excellence and 
+                "story": """My experiences in VSO showed me the gap between good intentions and systematic impact.
+                I realized that to help more people, I needed to understand healthcare operations - how to build
+                systems, manage resources, and create sustainable frameworks for care delivery. Pursuing my MHA
+                was about amplifying my ability to serve. It's where I learned that operational excellence and
                 human compassion aren't opposing forces - they work together to create dignified, accessible care.""",
                 "key_moments": [
                     "8.03 CGPA - Academic excellence in healthcare management",
@@ -130,13 +130,13 @@ portfolio_data = {
                 "years": "June 2024 - Present",
                 "title": "Building End-of-Life Care from the Ground Up",
                 "organization": "Manipal Hospice and Respite Centre",
-                "story": """I joined the Hospice at its very inception - before the first patient arrived, before the systems were 
-                in place, when it was just a vision of dignified end-of-life care. Being there from day one has been 
-                the most profound experience of my career. I've had the privilege of literally building the operational 
-                foundation of a place that will provide comfort to countless families. From conducting mock drills to 
-                ensure patient safety, to designing workflows that honor both medical necessity and human dignity, 
-                to navigating government liaisons for death certificates - every task has taught me that operational 
-                excellence in healthcare is an act of love. This is where I learned that the best way to serve is to 
+                "story": """I joined the Hospice at its very inception - before the first patient arrived, before the systems were
+                in place, when it was just a vision of dignified end-of-life care. Being there from day one has been
+                the most profound experience of my career. I've had the privilege of literally building the operational
+                foundation of a place that will provide comfort to countless families. From conducting mock drills to
+                ensure patient safety, to designing workflows that honor both medical necessity and human dignity,
+                to navigating government liaisons for death certificates - every task has taught me that operational
+                excellence in healthcare is an act of love. This is where I learned that the best way to serve is to
                 build systems that allow compassion to flow seamlessly.""",
                 "key_moments": [
                     "Joined at inception - part of the founding operational team",
@@ -152,7 +152,7 @@ portfolio_data = {
             }
         ]
     },
-    
+
     # WHO I AM - Core Values
     "who_i_am": {
         "title": "Who I Am",
@@ -180,7 +180,7 @@ portfolio_data = {
             }
         ]
     },
-    
+
     # PROFESSIONAL EXPERTISE
     "skills": {
         "Healthcare Operations": [
@@ -202,7 +202,7 @@ portfolio_data = {
             "Community Health Programs"
         ]
     },
-    
+
     # EDUCATION
     "education": [
         {
@@ -226,21 +226,21 @@ portfolio_data = {
             ]
         }
     ],
-    
+
     # CERTIFICATIONS
     "certifications": [
         {"name": "Lean Six Sigma - Yellow Belt", "issuer": "Anexas Group", "date": "2025"},
         {"name": "Supply Chain and Logistics", "issuer": "Coursera", "date": "2025"},
         {"name": "Systematic Review Workshop", "issuer": "MAHE - DHR TRC", "date": "2025"}
     ],
-    
+
     # CONTACT CTA
     "contact_cta": {
         "title": "Let's Connect",
         "message": "I'm always open to conversations about healthcare, operations, volunteering, or how we can work together to make care more human-centered.",
         "button_text": "Get in Touch"
     },
-    
+
     # WORK EXPERIENCE - Professional Roles
     "experience": [
         {
@@ -269,7 +269,7 @@ portfolio_data = {
             ]
         }
     ],
-    
+
     # LEADERSHIP & VOLUNTEER EXPERIENCE
     "leadership": [
         {
@@ -313,7 +313,7 @@ portfolio_data = {
             ]
         }
     ],
-    
+
     # AWARDS & RECOGNITION
     "awards": [
         {
@@ -329,7 +329,7 @@ portfolio_data = {
             "description": "Led Team Manipal as event coordinator, managing logistics and team coordination across multiple events to secure overall championship."
         }
     ],
-    
+
     # LANGUAGES
     "languages": ["English", "Hindi", "Kannada", "Konkani"]
 }
